@@ -9,3 +9,10 @@
 
 controllers:
     resource: routing.controllers
+
+    # config/routes.yaml
+home:
+    path: /
+    controller: Symfony\Bundle\FrameworkBundle\Controller\TemplateController::templateAction
+    defaults:
+        template: 'hello.html.twig'

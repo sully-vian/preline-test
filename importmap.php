@@ -25,4 +25,11 @@ return [
     '@hotwired/turbo' => [
         'version' => '8.0.23',
     ],
+'preline' => [
+    'path' => './assets/vendor/preline/preline.js',
+  ],
+  'preline/variants.css' => [
+    'path' => './assets/vendor/preline/variants.css',
+    'type' => 'css',
+  ],
 ];

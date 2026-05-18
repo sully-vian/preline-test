@@ -1,4 +1,10 @@
 import './stimulus_bootstrap.js';
+import 'preline';
+
+document.addEventListener('DOMContentLoaded', () => {
+  window.HSStaticMethods.autoInit();
+});
+
 /*
  * Welcome to your app's main JavaScript file!
  *
